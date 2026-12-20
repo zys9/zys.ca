@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>zys.ca</title>
+<meta name="description" content="Coming soon.">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { height:100%; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Helvetica Neue", Arial, sans-serif;
+    background: linear-gradient(180deg, #f7f5ef 0%, #efece2 55%, #e6e2d4 100%);
+    color:#2b2b28; overflow:hidden;
+    display:flex; align-items:center; justify-content:center;
+  }
+  svg.scene { position:fixed; inset:0; width:100%; height:100%; }
+  main { position:relative; text-align:center; padding:24px; margin-top:-12vh; }
+  .seal {
+    width:64px; height:64px; margin:0 auto 28px; border-radius:8px;
+    background:#b33a2b; color:#f7f0e6;
+    display:flex; align-items:center; justify-content:center;
+    font-size:17px; font-weight:700; letter-spacing:.14em; text-indent:.14em;
+    box-shadow:0 6px 18px rgba(179,58,43,.25);
+    transform:rotate(-2deg);
+  }
+  h1 { font-size:clamp(28px,5vw,44px); font-weight:600; letter-spacing:.01em; }
+  p { margin-top:12px; font-size:16px; color:#6d6a5f; letter-spacing:.04em; }
+  @media (prefers-color-scheme: dark) {
+    body { background:linear-gradient(180deg,#191a18 0%,#20211d 55%,#26271f 100%); color:#ece9dd; }
+    p { color:#a3a091; }
+  }
+</style>
+</head>
+<body>
+<svg class="scene" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+  <circle cx="1120" cy="190" r="52" fill="#b33a2b" opacity="0.16"/>
+  <path d="M0 620 L180 470 L330 580 L520 400 L700 560 L880 430 L1060 590 L1240 460 L1440 600 L1440 900 L0 900 Z" fill="#3c4038" opacity="0.14"/>
+  <path d="M0 710 L220 560 L420 680 L640 520 L860 690 L1080 550 L1280 680 L1440 590 L1440 900 L0 900 Z" fill="#2e322c" opacity="0.22"/>
+  <path d="M0 800 L260 680 L520 790 L780 660 L1040 800 L1260 700 L1440 790 L1440 900 L0 900 Z" fill="#22261f" opacity="0.34"/>
+  <rect x="0" y="600" width="1440" height="46" fill="#f7f5ef" opacity="0.35"/>
+  <rect x="0" y="700" width="1440" height="38" fill="#f7f5ef" opacity="0.28"/>
+</svg>
+<main>
+  <div class="seal">ZYS</div>
+  <h1>Coming soon</h1>
+  <p>zys.ca</p>
+</main>
+</body>
+</html>
